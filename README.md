@@ -75,6 +75,8 @@ See the live cards (pros/cons, payment notes, residency) at https://cnai.dev/too
 - [OpenAI API alternatives](https://cnai.dev/alternatives/openai-api-alternatives/)
 - [Runway alternatives](https://cnai.dev/alternatives/runway-alternatives/)
 - [Cursor alternatives](https://cnai.dev/alternatives/cursor-alternatives/)
+- [Midjourney alternatives](https://cnai.dev/alternatives/midjourney-alternatives/)
+- [ElevenLabs alternatives](https://cnai.dev/alternatives/elevenlabs-alternatives/)
 
 ## Contributing
 
