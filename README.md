@@ -67,7 +67,7 @@ Source: `https://cnai.dev/licenses/` / `src/data/licenses.json`. **Not legal adv
 
 ## Overseas-reachable tools (editor-verified seeds)
 
-See the live cards (pros/cons, payment notes, residency) at https://cnai.dev/tools/ — **25 editor-verified seeds** across five categories (api-infra, coding-devtools, agents-mcp, media-gen, productivity-saas). Batch includes DeepSeek Platform, Alibaba Model Studio, SiliconFlow, Novita, Z.ai Global API, BytePlus ModelArk, Kling, Hailuo, Vidu, PixVerse, SeaArt, TRAE, Qoder, Qwen Code, Cherry Studio, Dify, Coze, RAGFlow, LobeHub, Manus, Qwen Chat, Kimi API, Kimi Web, Plaud AI, Chatbox (verified dates on each card).
+See the live cards (pros/cons, payment notes, residency) at https://cnai.dev/tools/ — **40 editor-verified seeds** across five categories (api-infra, coding-devtools, agents-mcp, media-gen, productivity-saas). Batch includes prior seeds plus T08 additions: MiniMax Open Platform, StepFun Open Platform, Tencent Cloud TokenHub, Baidu Comate, MetaGPT, DB-GPT, FastGPT, DeerFlow, CAMEL-AI, Alibaba Wan, Dreamina, Fish Audio, Cutout.Pro, Monica, Felo (verified dates on each card).
 
 ## Alternatives briefs
 
@@ -77,6 +77,8 @@ See the live cards (pros/cons, payment notes, residency) at https://cnai.dev/too
 - [Cursor alternatives](https://cnai.dev/alternatives/cursor-alternatives/)
 - [Midjourney alternatives](https://cnai.dev/alternatives/midjourney-alternatives/)
 - [ElevenLabs alternatives](https://cnai.dev/alternatives/elevenlabs-alternatives/)
+- [Sora alternatives](https://cnai.dev/alternatives/sora-alternatives/)
+- [Perplexity alternatives](https://cnai.dev/alternatives/perplexity-alternatives/)
 
 ## Contributing
 
