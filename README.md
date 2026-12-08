@@ -17,7 +17,7 @@ This README is a static snapshot companion to **[cnai.dev](https://cnai.dev/)**.
 | [Prices](https://cnai.dev/prices/) | OpenRouter whitelist, multipliers vs fixed GPT-6.1 Sol / Claude Opus 5.5 baselines, observed history (no interpolation), monthly cost estimate |
 | [Licenses](https://cnai.dev/licenses/) | China open-weight commercial license & overseas hosting matrix |
 | [Tools](https://cnai.dev/tools/) | Editor-verified directory (coding, agents, media, API infra, productivity) |
-| [Alternatives](https://cnai.dev/alternatives/) | China vs Claude / OpenAI / Runway / Cursor / Midjourney / ElevenLabs briefs with sources |
+| [Alternatives](https://cnai.dev/alternatives/) | China vs Claude / OpenAI / Runway / Cursor / Midjourney / ElevenLabs / Sora / Perplexity / HeyGen / GitHub Copilot briefs with sources |
 | [Submit](https://cnai.dev/submit/) | Free editorial queue / Fast-Track review / labeled sponsorship (no “buy rankings” packages) |
 
 ## OpenRouter listed price snapshot (2026-12-08)
@@ -67,7 +67,7 @@ Source: `https://cnai.dev/licenses/` / `src/data/licenses.json`. **Not legal adv
 
 ## Overseas-reachable tools (editor-verified seeds)
 
-See the live cards (pros/cons, payment notes, residency) at https://cnai.dev/tools/ — **40 editor-verified seeds** across five categories (api-infra, coding-devtools, agents-mcp, media-gen, productivity-saas). Batch includes prior seeds plus T08 additions: MiniMax Open Platform, StepFun Open Platform, Tencent Cloud TokenHub, Baidu Comate, MetaGPT, DB-GPT, FastGPT, DeerFlow, CAMEL-AI, Alibaba Wan, Dreamina, Fish Audio, Cutout.Pro, Monica, Felo (verified dates on each card).
+See the live cards (pros/cons, payment notes, residency) at https://cnai.dev/tools/ — **60 editor-verified seeds** across five categories (api-infra, coding-devtools, agents-mcp, media-gen, productivity-saas). T09 batch expands each category to ≥10 tools; see cnai.dev/tools/ cards for verification dates and sources. Draft-only until the next companion-repo sync after merge/deploy.
 
 ## Alternatives briefs
 
@@ -79,6 +79,8 @@ See the live cards (pros/cons, payment notes, residency) at https://cnai.dev/too
 - [ElevenLabs alternatives](https://cnai.dev/alternatives/elevenlabs-alternatives/)
 - [Sora alternatives](https://cnai.dev/alternatives/sora-alternatives/)
 - [Perplexity alternatives](https://cnai.dev/alternatives/perplexity-alternatives/)
+- [HeyGen alternatives](https://cnai.dev/alternatives/heygen-alternatives/)
+- [GitHub Copilot alternatives](https://cnai.dev/alternatives/github-copilot-alternatives/)
 
 ## Contributing
 
